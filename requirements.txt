@@ -1,0 +1,12 @@
+numpy
+scipy
+opencv-python-headless
+Pillow
+rasterio
+shapely>=2.1
+pyproj
+geopandas
+osmium
+reportlab
+fonttools
+pymupdf

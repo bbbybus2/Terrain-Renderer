@@ -1,0 +1,26 @@
+# Local configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.log
+.DS_Store
+.vscode/
+.idea/
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+work/
+fonts/
+reference/
+*.gpkg
+*.pbf
+*.wkb
+*.geojson
+boundary/*.json
+rivers/deps/
+*.pdf
+*.png
+*.so
